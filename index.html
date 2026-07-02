@@ -1,0 +1,876 @@
+
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Founder Survival Kit - Rantang</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom animations & scrollbar */
+    .animate-in { animation: fadeIn 0.3s ease-out forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Hide scrollbar for nav but keep functionality */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans text-slate-800 selection:bg-orange-200 selection:text-orange-900">
+
+  <!-- NAVIGATION -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center gap-2.5 font-extrabold text-2xl text-orange-600 tracking-tight">
+          <span class="flex items-center justify-center p-1.5 bg-orange-600 text-white rounded-lg">
+            <!-- Custom Rantang Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 5V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              <rect x="5" y="5" width="14" height="5" rx="1" />
+              <rect x="5" y="11" width="14" height="5" rx="1" />
+              <rect x="5" y="17" width="14" height="5" rx="1" />
+              <path d="M3 7v10" />
+              <path d="M21 7v10" />
+            </svg>
+          </span>
+          Rantang
+        </div>
+        <div class="hidden md:flex space-x-2 overflow-x-auto no-scrollbar">
+          <a href="#profile" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">1. Profile</a>
+          <a href="#regulations" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">2. Top Regs</a>
+          <a href="#checklist" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">3. Checklist</a>
+          <a href="#redflags" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">4. Red Flags</a>
+          <a href="#contracts" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">5. Contracts</a>
+          <a href="#crisis" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">6. Crisis</a>
+          <a href="#summary" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">7. Summary</a>
+          <a href="#reflection" class="px-4 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-orange-700 hover:bg-orange-100 whitespace-nowrap transition-all">8. Reflection</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <div class="relative bg-gradient-to-br from-orange-600 to-red-600 text-white py-24 sm:py-32 overflow-hidden">
+    <!-- Background Silhouettes -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden">
+      <i data-lucide="utensils" class="absolute -top-10 -left-10 text-orange-900 opacity-10 transform -rotate-12 w-64 h-64"></i>
+      <i data-lucide="coffee" class="absolute top-20 -right-20 text-orange-900 opacity-10 transform rotate-12 w-80 h-80"></i>
+      <i data-lucide="utensils" class="absolute bottom-10 left-1/3 text-orange-900 opacity-10 transform rotate-45 w-48 h-48"></i>
+      <i data-lucide="coffee" class="absolute -bottom-20 right-1/4 text-white opacity-5 transform -rotate-45 w-72 h-72"></i>
+      <i data-lucide="utensils" class="absolute top-1/4 left-2/3 text-white opacity-5 transform rotate-90 w-40 h-40"></i>
+    </div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 drop-shadow-sm">
+        Founder Survival Kit
+      </h1>
+      <p class="mt-4 text-xl sm:text-2xl text-orange-100 max-w-3xl mx-auto mb-10 leading-relaxed drop-shadow-sm">
+        Legal Handbook for Startup Founders.<br/>
+        Panduan hukum praktis untuk membangun startup <span class="font-bold text-white">Food Delivery "Rantang"</span> di Indonesia.
+      </p>
+      <a href="#profile" class="inline-flex items-center gap-2 bg-white text-orange-600 font-bold px-8 py-4 rounded-full shadow-lg hover:bg-orange-50 hover:scale-105 transition-all">
+        Mulai Membaca Panduan <i data-lucide="chevron-down" class="w-5 h-5"></i>
+      </a>
+    </div>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-32">
+
+    <!-- 1. STARTUP PROFILE -->
+    <section id="profile" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="building-2" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">01. Startup Profile</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Konteks bisnis yang menjadi dasar panduan hukum ini.</p>
+      </div>
+      
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row border border-gray-100">
+        <div class="md:w-2/5 bg-orange-50 p-10 flex flex-col justify-center items-center text-center border-r border-orange-100">
+          <div class="w-24 h-24 bg-gradient-to-tr from-orange-500 to-red-500 rounded-3xl shadow-lg mb-6 flex items-center justify-center text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><rect x="5" y="5" width="14" height="5" rx="1"/><rect x="5" y="11" width="14" height="5" rx="1"/><rect x="5" y="17" width="14" height="5" rx="1"/><path d="M3 7v10"/><path d="M21 7v10"/></svg>
+          </div>
+          <h3 class="text-3xl font-extrabold text-gray-900 mb-2">Rantang</h3>
+          <p class="text-orange-600 font-medium tracking-wide uppercase text-sm">Food Delivery Platform</p>
+        </div>
+        <div class="md:w-3/5 p-10 grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div>
+            <div class="flex items-center gap-2 text-gray-900 font-bold mb-2">
+              <i data-lucide="target" class="w-5 h-5 text-orange-500"></i> Model Bisnis
+            </div>
+            <p class="text-gray-600 leading-relaxed">Platform aggregator (B2B2C) yang menghubungkan UMKM kuliner dan <i>cloud kitchens</i> lokal dengan pelanggan, didukung mitra pengemudi independen.</p>
+          </div>
+          <div>
+            <div class="flex items-center gap-2 text-gray-900 font-bold mb-2">
+              <i data-lucide="users" class="w-5 h-5 text-orange-500"></i> Target User
+            </div>
+            <p class="text-gray-600 leading-relaxed">Profesional muda, mahasiswa, dan keluarga sibuk di kota Tier 1 dan 2 yang mencari opsi makanan lokal berkualitas dengan pengiriman cepat.</p>
+          </div>
+          <div class="sm:col-span-2">
+            <div class="flex items-center gap-2 text-gray-900 font-bold mb-2">
+              <i data-lucide="trending-up" class="w-5 h-5 text-orange-500"></i> Cara Menghasilkan Revenue
+            </div>
+            <ul class="list-disc list-inside text-gray-600 space-y-1">
+              <li>Komisi bagi hasil dari setiap transaksi merchant (15-20%).</li>
+              <li>Biaya pengiriman (Delivery Fee) dari pelanggan.</li>
+              <li>Langganan fitur premium untuk merchant (visibilitas lebih tinggi).</li>
+              <li>In-app advertising.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TOP REGULATIONS -->
+    <section id="regulations" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="scale" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">02. Top Regulations Every Founder Must Know</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Hukum dasar yang mengikat operasional Rantang sehari-hari.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="regs-container">
+        <!-- Rendered via JS to save space, but written explicitly for standalone use -->
+        
+        <!-- REG 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU Perseroan Terbatas (UU PT)</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Pemisahan harta pribadi dan perusahaan.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Saat mendirikan badan hukum awal.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Founder bertanggung jawab hingga harta pribadi jika PT tidak sah.</div>
+          </div>
+          <button onclick="toggleReg('reg-1')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-1" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-1" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 3 Ayat (1) UU No. 40 Tahun 2007</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Pemegang saham Perseroan tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perseroan dan tidak bertanggung jawab atas kerugian Perseroan melebihi saham yang dimiliki."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Ini adalah prinsip 'Tanggung Jawab Terbatas'. Jika perusahaan food delivery Anda kelak bangkrut atau digugat, aset pribadi Anda (seperti rumah/mobil) akan aman dan tidak bisa disita, asalkan Anda tidak pernah mencampuradukkan uang pribadi dengan uang PT.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REG 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU Perlindungan Data Pribadi (UU PDP)</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Standar perlindungan data user, driver, & merchant.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Saat merancang flow registrasi dan database.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Denda sanksi administratif berat hingga pidana jika data bocor.</div>
+          </div>
+          <button onclick="toggleReg('reg-2')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-2" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-2" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 16 Ayat (1) UU No. 27 Tahun 2022</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Pemrosesan Data Pribadi dilakukan berdasarkan dasar pemrosesan Data Pribadi... [salah satunya] persetujuan yang sah secara eksplisit dari Subjek Data Pribadi."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Sebagai founder platform aggregator, Anda tidak bisa sembarangan melacak lokasi atau menyimpan KTP pengguna maupun mitra driver. Anda wajib menyediakan tombol persetujuan (consent) yang transparan saat mereka pertama kali mendaftar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REG 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU ITE</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Regulasi transaksi elektronik & kewajiban PSE.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Saat launch aplikasi dan operasional platform.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Pemblokiran aplikasi oleh Kominfo jika tidak terdaftar sebagai PSE.</div>
+          </div>
+          <button onclick="toggleReg('reg-3')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-3" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-3" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 15 Ayat (1) UU No. 11 Tahun 2008</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Setiap Penyelenggara Sistem Elektronik harus menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Karena Anda akan membangun platform digital, bisnis Anda wajib didaftarkan sebagai Penyelenggara Sistem Elektronik (PSE) Lingkup Privat ke Kominfo, dan Anda bertanggung jawab penuh jika sistem aplikasi nantinya diserang peretas (hacker).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REG 4 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU Ketenagakerjaan</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Mengatur hubungan kerja Karyawan vs Mitra.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Saat merekrut tim internal dan mitra driver.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Gugatan hubungan industrial dari driver yang merasa berstatus karyawan.</div>
+          </div>
+          <button onclick="toggleReg('reg-4')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-4" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-4" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 1 Angka 15 UU No. 13 Tahun 2003</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Hubungan kerja adalah hubungan antara pengusaha dengan pekerja/buruh berdasarkan perjanjian kerja, yang mempunyai unsur pekerjaan, upah, dan perintah."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Kunci krusial: Jika platform Anda nantinya memberikan target pesanan wajib, jam kerja kaku, dan sanksi sepihak kepada mitra driver (memenuhi 'unsur perintah'), pengadilan bisa mengubah status kemitraan mereka menjadi 'Karyawan' yang berhak menuntut pesangon.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REG 5 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU Perlindungan Konsumen</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Standar layanan, komplain, dan kualitas makanan.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Saat membuat Terms of Service & SOP Customer Service.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Class action dari konsumen jika makanan membahayakan kesehatan.</div>
+          </div>
+          <button onclick="toggleReg('reg-5')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-5" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-5" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 18 Ayat (1) Huruf a UU No. 8 Tahun 1999</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Pelaku usaha dilarang membuat atau mencantumkan klausula baku yang: a. menyatakan pengalihan tanggung jawab pelaku usaha."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Syarat & Ketentuan (T&C) di aplikasi Anda nanti tidak boleh mencantumkan klausul sepihak seperti 'Perusahaan lepas tangan dari segala kerugian pelanggan akibat kualitas makanan'. Secara hukum, kontrak baku yang membebaskan tanggung jawab mutlak seperti itu dianggap batal demi hukum.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REG 6 -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 hover:border-orange-300 transition-colors flex flex-col h-full">
+          <h4 class="font-bold text-lg text-gray-900 mb-3">UU Merek</h4>
+          <p class="text-sm text-gray-600 mb-4"><span class="font-semibold text-gray-800">Fungsi:</span> Hak eksklusif atas nama dan logo 'Rantang'.</p>
+          <div class="space-y-2 mt-auto mb-5">
+            <div class="text-xs bg-blue-50 text-blue-800 p-2 rounded"><strong>Kapan Digunakan:</strong> Sebelum launching ke publik.</div>
+            <div class="text-xs bg-red-50 text-red-800 p-2 rounded"><strong>Risiko Abaikan:</strong> Gugatan pihak lain dan terpaksa re-branding massal yang mahal.</div>
+          </div>
+          <button onclick="toggleReg('reg-6')" class="mt-auto w-full flex items-center justify-between px-4 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-sm font-semibold rounded-xl transition-colors">
+            <span>Lihat Referensi Pasal</span>
+            <i data-lucide="chevron-down" id="icon-reg-6" class="w-4 h-4 transition-transform"></i>
+          </button>
+          <div id="reg-6" class="hidden mt-3 p-4 bg-orange-50 border border-orange-200 rounded-xl text-sm animate-in">
+            <div class="mb-2"><span class="font-bold text-orange-900 flex items-center gap-1.5"><i data-lucide="scale" class="w-3.5 h-3.5 text-orange-600"></i> Pasal 3 UU No. 20 Tahun 2016</span></div>
+            <div class="mb-3 italic text-gray-700 border-l-2 border-orange-400 pl-3 leading-relaxed">"Hak atas Merek diperoleh setelah Merek tersebut terdaftar."</div>
+            <div class="bg-white p-3 rounded-lg border border-orange-100">
+              <span class="font-bold text-gray-900 text-xs uppercase tracking-wider block mb-1">Penjelasan Praktis:</span>
+              <p class="text-gray-700">Hukum di Indonesia menggunakan asas 'First to File'. Sekalipun aplikasi Anda sudah beroperasi lebih dulu, jika ada pihak lain yang mendaftarkan nama merek atau logo Anda ke DJKI sebelum Anda, maka merekalah pemilik sahnya di mata hukum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOUNDER ACTION CHECKLIST -->
+    <section id="checklist" class="scroll-mt-24 relative">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="check-square" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">03. Founder Action Checklist</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Langkah legal praktis sesuai tahapan pertumbuhan startup.</p>
+      </div>
+      
+      <div class="max-w-4xl mx-auto">
+        <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
+          
+          <!-- Step 1 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 font-bold">1</div>
+            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-2xl shadow-sm border border-gray-200">
+              <h4 class="font-bold text-orange-600 text-lg mb-1">30 Hari Pertama</h4>
+              <p class="text-sm font-medium text-gray-800 mb-3">Legalitas Dasar</p>
+              <ul class="space-y-1.5">
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Buat Founder Agreement</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Akta Pendirian PT via Notaris</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Daftar NIB di sistem OSS</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Daftar Merek 'Rantang' ke DJKI</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 font-bold">2</div>
+            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-2xl shadow-sm border border-gray-200">
+              <h4 class="font-bold text-orange-600 text-lg mb-1">Saat Hiring Pertama</h4>
+              <p class="text-sm font-medium text-gray-800 mb-3">Pembentukan Tim</p>
+              <ul class="space-y-1.5">
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Siapkan draf PKWT / PKWTT (Berdasarkan UU Ketenagakerjaan)</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Tandatangan NDA dengan core team</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Daftar BPJS Ketenagakerjaan & Kesehatan</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 font-bold">3</div>
+            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-2xl shadow-sm border border-gray-200">
+              <h4 class="font-bold text-orange-600 text-lg mb-1">Saat Launch Produk</h4>
+              <p class="text-sm font-medium text-gray-800 mb-3">Go-to-Market</p>
+              <ul class="space-y-1.5">
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Daftar PSE Lingkup Privat ke Kominfo (Berdasarkan UU ITE)</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Publish Terms of Service & Privacy Policy di App</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Siapkan e-kontrak untuk Merchant UMKM</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 font-bold">4</div>
+            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-2xl shadow-sm border border-gray-200">
+              <h4 class="font-bold text-orange-600 text-lg mb-1">Saat Menerima Investor</h4>
+              <p class="text-sm font-medium text-gray-800 mb-3">Fundraising</p>
+              <ul class="space-y-1.5">
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Merapikan Cap Table</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Due Diligence (Audit legalitas & kontrak aktif)</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Review Term Sheet & SHA (Shareholders Agreement)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 font-bold">5</div>
+            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-2xl shadow-sm border border-gray-200">
+              <h4 class="font-bold text-orange-600 text-lg mb-1">Saat Scale-Up</h4>
+              <p class="text-sm font-medium text-gray-800 mb-3">Ekspansi</p>
+              <ul class="space-y-1.5">
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Audit kepatuhan UU PDP secara berkala</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Review ulang kontrak kemitraan driver</li>
+                <li class="text-sm text-gray-600 flex items-start gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i>Pendaftaran Paten (jika ada inovasi algoritma route delivery)</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LEGAL RED FLAGS -->
+    <section id="redflags" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="alert-triangle" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">04. Legal Red Flags</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">10 kesalahan fatal yang sering menjatuhkan startup. Jangan ulangi kesalahan mereka.</p>
+      </div>
+      
+      <div class="max-w-4xl mx-auto" id="redflags-container">
+        <!-- Rendered via JS initialization -->
+      </div>
+    </section>
+
+    <!-- 5. CONTRACTS -->
+    <section id="contracts" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="file-signature" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">05. Contracts Every Founder Needs</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Dokumen fundamental pelindung aset dan hubungan bisnis.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="contracts-container">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- 6. CRISIS SURVIVAL -->
+    <section id="crisis" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="shield-alert" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">06. Crisis Survival Section</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Panduan respon cepat saat krisis melanda perusahaan.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-200 flex flex-col md:flex-row overflow-hidden">
+        <div class="md:w-1/3 bg-slate-50 border-r border-gray-200 flex flex-col" id="crisis-tabs">
+          <button onclick="switchCrisisTab('data-breach')" class="crisis-tab-btn w-full text-left px-6 py-4 font-medium transition-colors border-l-4 bg-white border-orange-500 text-orange-600" data-target="data-breach">Data Breach (Kebocoran Data)</button>
+          <button onclick="switchCrisisTab('founder-dispute')" class="crisis-tab-btn w-full text-left px-6 py-4 font-medium transition-colors border-l-4 border-transparent text-gray-600 hover:bg-gray-100" data-target="founder-dispute">Sengketa Co-founder</button>
+          <button onclick="switchCrisisTab('consumer-suit')" class="crisis-tab-btn w-full text-left px-6 py-4 font-medium transition-colors border-l-4 border-transparent text-gray-600 hover:bg-gray-100" data-target="consumer-suit">Gugatan Konsumen</button>
+          <button onclick="switchCrisisTab('trademark')" class="crisis-tab-btn w-full text-left px-6 py-4 font-medium transition-colors border-l-4 border-transparent text-gray-600 hover:bg-gray-100" data-target="trademark">Pelanggaran Merek</button>
+          <button onclick="switchCrisisTab('employee')" class="crisis-tab-btn w-full text-left px-6 py-4 font-medium transition-colors border-l-4 border-transparent text-gray-600 hover:bg-gray-100" data-target="employee">Konflik Karyawan (Demo Driver)</button>
+        </div>
+        
+        <div class="md:w-2/3 p-8 relative min-h-[300px]">
+          <!-- Crisis Contents -->
+          <div id="data-breach" class="crisis-content animate-in">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Kebocoran Data Pelanggan Rantang</h3>
+            <div class="space-y-4">
+              <p class="text-gray-600"><strong class="text-gray-900">Apa yang harus dilakukan:</strong> Segera tutup celah keamanan. Dalam waktu 3x24 jam, laporkan insiden kepada Kementerian Kominfo dan beritahukan pengguna yang terdampak secara transparan.</p>
+              <div class="p-4 bg-orange-50 rounded-lg border border-orange-100">
+                <strong class="flex items-center gap-2 text-orange-800 mb-2"><i data-lucide="scale" class="w-4 h-4"></i> Landasan Regulasi:</strong>
+                <p class="text-orange-900 text-sm"><strong>UU Perlindungan Data Pribadi (UU PDP):</strong> Mewajibkan Pengendali Data (Rantang) untuk memberitahukan kegagalan pelindungan data secara tertulis kepada subjek data dan lembaga terkait (Pasal 46).</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="founder-dispute" class="crisis-content hidden animate-in">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Sengketa Kepemilikan antar Co-founder</h3>
+            <div class="space-y-4">
+              <p class="text-gray-600"><strong class="text-gray-900">Apa yang harus dilakukan:</strong> Periksa kembali <i>Founder Agreement</i> dan <i>Shareholders Agreement</i>. Eksekusi klausul penyelesaian sengketa (mediasi/arbitrase) atau klausul <i>buyout</i>. Jangan gunakan dana PT untuk membiayai sengketa pribadi.</p>
+              <div class="p-4 bg-orange-50 rounded-lg border border-orange-100">
+                <strong class="flex items-center gap-2 text-orange-800 mb-2"><i data-lucide="scale" class="w-4 h-4"></i> Landasan Regulasi:</strong>
+                <p class="text-orange-900 text-sm"><strong>UU PT & KUHPerdata:</strong> Konflik internal pemegang saham tunduk pada Anggaran Dasar PT. Perjanjian tertulis antar founder berlaku sebagai UU (Pasal 1320 & 1338 KUHPerdata).</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="consumer-suit" class="crisis-content hidden animate-in">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Keracunan Makanan Massal dari Merchant</h3>
+            <div class="space-y-4">
+              <p class="text-gray-600"><strong class="text-gray-900">Apa yang harus dilakukan:</strong> Suspend merchant terkait dari platform segera. Buka jalur komunikasi khusus untuk korban. Buktikan melalui kontrak bahwa tanggung jawab kualitas makanan ada pada merchant, Rantang hanya penyedia platform perantara.</p>
+              <div class="p-4 bg-orange-50 rounded-lg border border-orange-100">
+                <strong class="flex items-center gap-2 text-orange-800 mb-2"><i data-lucide="scale" class="w-4 h-4"></i> Landasan Regulasi:</strong>
+                <p class="text-orange-900 text-sm"><strong>UU Perlindungan Konsumen:</strong> Konsumen berhak atas ganti rugi. Namun dengan T&C yang tepat (Berdasarkan UU ITE soal safe harbor policy), platform aggregator bisa berlindung dari liabilitas produk langsung jika telah menerapkan due diligence.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="trademark" class="crisis-content hidden animate-in">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Somasi Penggunaan Nama 'Rantang'</h3>
+            <div class="space-y-4">
+              <p class="text-gray-600"><strong class="text-gray-900">Apa yang harus dilakukan:</strong> Cek Pangkalan Data Kekayaan Intelektual (PDKI). Apakah pihak yang mensomasi memiliki sertifikat merek di kelas yang sama (misal Kelas 39 / 43)? Jika iya dan pendaftaran mereka lebih dulu, pertimbangkan re-branding atau negosiasi lisensi.</p>
+              <div class="p-4 bg-orange-50 rounded-lg border border-orange-100">
+                <strong class="flex items-center gap-2 text-orange-800 mb-2"><i data-lucide="scale" class="w-4 h-4"></i> Landasan Regulasi:</strong>
+                <p class="text-orange-900 text-sm"><strong>UU Merek dan Indikasi Geografis:</strong> Menggunakan asas <i>First to File</i>. Pihak pertama yang mendaftarkan dan disetujui DJKI adalah pemilik hak eksklusif yang sah, terlepas dari siapa yang pertama menggunakan.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="employee" class="crisis-content hidden animate-in">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Demo Mitra Pengemudi Menuntut Status Karyawan</h3>
+            <div class="space-y-4">
+              <p class="text-gray-600"><strong class="text-gray-900">Apa yang harus dilakukan:</strong> Lakukan audiensi. Pastikan mekanisme operasional di lapangan benar-benar mencerminkan "Kemitraan" (tidak ada unsur: Perintah mutlak, Pekerjaan terikat waktu, dan Upah tetap). Konsultasikan ke Dinas Tenaga Kerja.</p>
+              <div class="p-4 bg-orange-50 rounded-lg border border-orange-100">
+                <strong class="flex items-center gap-2 text-orange-800 mb-2"><i data-lucide="scale" class="w-4 h-4"></i> Landasan Regulasi:</strong>
+                <p class="text-orange-900 text-sm"><strong>UU Ketenagakerjaan & UU Cipta Kerja:</strong> Menetapkan kriteria jelas hubungan kerja (Perintah, Pekerjaan, Upah). Jika ketiga unsur ini terpenuhi, hubungan kemitraan batal demi hukum menjadi hubungan kerja.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SUMMARY OF ALL REGULATIONS -->
+    <section id="summary" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="book-marked" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">07. Summary of All Regulations</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Rekapitulasi seluruh undang-undang esensial yang dibahas dalam mata kuliah.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+        <table class="min-w-full bg-white text-left text-sm">
+          <thead class="bg-slate-800 text-white">
+            <tr>
+              <th class="py-4 px-4 font-semibold w-1/4">Regulasi</th>
+              <th class="py-4 px-4 font-semibold w-1/4">Fungsi & Pentingnya</th>
+              <th class="py-4 px-4 font-semibold w-1/4">Kapan Diperhatikan</th>
+              <th class="py-4 px-4 font-semibold w-1/4">Risiko Diabaikan</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200 text-gray-700">
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Perseroan Terbatas</td><td class="py-3 px-4 align-top">Badan hukum, pisah harta pribadi & PT.</td><td class="py-3 px-4 align-top">Pendirian, RUPS, perubahan modal.</td><td class="py-3 px-4 align-top text-red-700">Tanggung jawab pribadi renteng, sengketa saham.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">KUHPerdata (Kontrak)</td><td class="py-3 px-4 align-top">Dasar semua perjanjian (Psl 1320).</td><td class="py-3 px-4 align-top">Setiap buat NDA, T&C, kontrak mitra.</td><td class="py-3 px-4 align-top text-red-700">Kontrak batal demi hukum, sengketa perdata.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU PDP (Data Pribadi)</td><td class="py-3 px-4 align-top">Aturan main olah data user/driver.</td><td class="py-3 px-4 align-top">Desain sistem DB, marketing campaign.</td><td class="py-3 px-4 align-top text-red-700">Denda 2% revenue, pidana, reputasi hancur.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU ITE</td><td class="py-3 px-4 align-top">Legalitas e-contract & PSE.</td><td class="py-3 px-4 align-top">Peluncuran aplikasi, tanda tangan digital.</td><td class="py-3 px-4 align-top text-red-700">Aplikasi diblokir Kominfo, bukti digital tidak sah.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Perlindungan Konsumen</td><td class="py-3 px-4 align-top">Hak user atas layanan aman & komplain.</td><td class="py-3 px-4 align-top">Susun T&C dan prosedur refund/CS.</td><td class="py-3 px-4 align-top text-red-700">Gugatan ganti rugi, penarikan layanan.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Ketenagakerjaan & Ciptaker</td><td class="py-3 px-4 align-top">Aturan Karyawan vs Mitra.</td><td class="py-3 px-4 align-top">Hiring tim internal & rekrut driver.</td><td class="py-3 px-4 align-top text-red-700">Gugatan ke Pengadilan Hubungan Industrial.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Merek</td><td class="py-3 px-4 align-top">Hak eksklusif logo/nama 'Rantang'.</td><td class="py-3 px-4 align-top">Ide nama muncul, sebelum branding.</td><td class="py-3 px-4 align-top text-red-700">Dituntut pihak lain, ganti brand total.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Hak Cipta</td><td class="py-3 px-4 align-top">Lindungi source code & aset visual.</td><td class="py-3 px-4 align-top">Develop app, buat konten marketing.</td><td class="py-3 px-4 align-top text-red-700">Pembajakan kode, somasi pakai foto orang.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Paten</td><td class="py-3 px-4 align-top">Lindungi invensi teknologi (algoritma khusus).</td><td class="py-3 px-4 align-top">Menemukan tech baru yang non-obvious.</td><td class="py-3 px-4 align-top text-red-700">Ide teknologi ditiru kompetitor raksasa.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">UU Rahasia Dagang</td><td class="py-3 px-4 align-top">Lindungi data resep UMKM & business plan.</td><td class="py-3 px-4 align-top">Diskusi dengan investor & vendor.</td><td class="py-3 px-4 align-top text-red-700">Kebocoran strategi ke kompetitor.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">Regulasi Pajak</td><td class="py-3 px-4 align-top">Kewajiban PPh, PPN atas komisi.</td><td class="py-3 px-4 align-top">Setiap transaksi harian & penggajian.</td><td class="py-3 px-4 align-top text-red-700">Denda pajak berlipat, pemblokiran rekening.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">OSS / Perizinan</td><td class="py-3 px-4 align-top">Izin usaha dasar (NIB).</td><td class="py-3 px-4 align-top">PT berdiri, sebelum operasional.</td><td class="py-3 px-4 align-top text-red-700">Operasional ilegal, rekening bank ditolak.</td></tr>
+            <tr class="hover:bg-orange-50/50 transition-colors"><td class="py-3 px-4 font-semibold text-gray-900 align-top">Regulasi Sektoral (BPOM/Halal)</td><td class="py-3 px-4 align-top">Keamanan pangan mitra UMKM.</td><td class="py-3 px-4 align-top">Kurasi merchant yang onboarding.</td><td class="py-3 px-4 align-top text-red-700">Penutupan mitra oleh otoritas kesehatan.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. PERSONAL FOUNDER REFLECTION -->
+    <section id="reflection" class="scroll-mt-24">
+      <div class="mb-10 text-center">
+        <div class="inline-flex items-center justify-center p-3 mb-4 rounded-full bg-orange-100 text-orange-600">
+          <i data-lucide="lightbulb" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2">08. Personal Founder Reflection</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Intisari pembelajaran dari kacamata calon Founder Rantang.</p>
+      </div>
+
+      <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-8 md:p-12 text-white shadow-xl relative overflow-hidden">
+        <i data-lucide="book-open" class="absolute top-0 right-0 p-8 opacity-10 w-40 h-40"></i>
+        
+        <div class="relative z-10 grid md:grid-cols-3 gap-8">
+          <div class="space-y-4">
+            <h4 class="text-xl font-bold text-orange-400 flex items-center gap-2">
+              <i data-lucide="alert-triangle" class="w-5 h-5"></i> 3 Risiko Terbesar
+            </h4>
+            <ul class="space-y-3">
+              <li class="bg-slate-800/50 p-4 rounded-xl border border-slate-700 text-sm">
+                <strong class="text-white block mb-1">Salah Klasifikasi Mitra (UU Ketenagakerjaan):</strong> Risiko tuntutan massal driver yang membebani kas perusahaan secara tiba-tiba.
+              </li>
+              <li class="bg-slate-800/50 p-4 rounded-xl border border-slate-700 text-sm">
+                <strong class="text-white block mb-1">Sengketa Founder (KUHPerdata):</strong> Hancurnya startup dari dalam karena tidak adanya vesting agreement di awal pendirian.
+              </li>
+              <li class="bg-slate-800/50 p-4 rounded-xl border border-slate-700 text-sm">
+                <strong class="text-white block mb-1">Data Breach (UU PDP):</strong> Hilangnya kepercayaan publik dan ancaman pidana jika data pengguna dan UMKM bocor.
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="text-xl font-bold text-orange-400 flex items-center gap-2">
+              <i data-lucide="book-marked" class="w-5 h-5"></i> 3 Pelajaran Terpenting
+            </h4>
+            <ul class="space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2">
+                <div class="mt-1 w-2 h-2 rounded-full bg-orange-500 shrink-0"></div>
+                <p><strong>Legal is an Investment, not a Cost:</strong> Mengurus legalitas di awal (Merek, PT, Kontrak) jauh lebih murah daripada biaya pengacara saat terjadi sengketa.</p>
+              </li>
+              <li class="flex items-start gap-2">
+                <div class="mt-1 w-2 h-2 rounded-full bg-orange-500 shrink-0"></div>
+                <p><strong>First to File Rule:</strong> Hukum kekayaan intelektual Indonesia melindungi siapa yang mendaftar duluan, bukan sekadar siapa yang menggunakan duluan.</p>
+              </li>
+              <li class="flex items-start gap-2">
+                <div class="mt-1 w-2 h-2 rounded-full bg-orange-500 shrink-0"></div>
+                <p><strong>The Power of Clear Contracts:</strong> Kontrak (berdasarkan Pasal 1320 KUHPerdata) adalah instrumen antisipasi. Semua kemungkinan terburuk harus diatur jelas hitam di atas putih.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="text-xl font-bold text-orange-400 flex items-center gap-2">
+              <i data-lucide="trending-up" class="w-5 h-5"></i> Relevansi Masa Depan
+            </h4>
+            <p class="text-slate-300 leading-relaxed text-sm">
+              Sebagai Founder, saya bukan seorang sarjana hukum, namun *Handbook* ini memberikan <strong>kerangka berpikir (mental model)</strong>. Di masa depan saat saya benar-benar membangun Rantang, panduan ini akan menjadi "alarm" kapan saya bisa mengeksekusi ide sendiri dan kapan saya harus berhenti untuk berkonsultasi dengan Corporate Lawyer, demi mencegah risiko hukum yang mengancam kelangsungan hidup startup.
+            </p>
+            <div class="mt-6 p-4 bg-orange-500/20 border border-orange-500/30 rounded-xl text-orange-100 text-sm italic">
+              "Good founders build great products. Great founders build legally sound companies."
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800 text-center">
+    <p class="mb-2">Founder Survival Kit: Legal Handbook for Startup Founders</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="contract-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity">
+    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden animate-in">
+      <div class="px-6 py-4 border-b border-gray-100 flex justify-between items-center bg-orange-50">
+        <h3 class="font-bold text-xl text-orange-900 flex items-center gap-2">
+          <i data-lucide="file-text" class="w-5 h-5 text-orange-600"></i>
+          Draf <span id="modal-title"></span>
+        </h3>
+        <button onclick="closeModal()" class="p-2 hover:bg-orange-200 text-orange-800 rounded-full transition-colors focus:outline-none">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modal-content" class="p-6 md:p-8 overflow-y-auto flex-grow bg-white text-gray-700 space-y-4">
+        <!-- Injected via JS -->
+      </div>
+      <div class="p-4 border-t border-gray-100 bg-gray-50 flex justify-end">
+        <button onclick="closeModal()" class="px-6 py-2 bg-gray-800 hover:bg-gray-700 text-white font-bold rounded-full transition-colors">
+          Tutup Dokumen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Smooth Scrolling untuk Navigasi (Fix untuk klik link)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return; // Lewati jika hanya hash kosong
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          targetElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // --- DATA RED FLAGS ---
+    const redFlagsData = [
+      { 
+        title: "1. Tidak mendaftarkan Merek di awal", 
+        desc: "Menganggap pendaftaran merek bisa ditunda nanti setelah startup sukses. Padahal sistem hukum di Indonesia menganut asas konstitutif.",
+        dasarHukum: "Pasal 3 UU No. 20 Tahun 2016 tentang Merek dan Indikasi Geografis: \"Hak atas Merek diperoleh setelah Merek tersebut terdaftar.\" (Siapa cepat mendaftar, dia yang diakui negara alias First to File).", 
+        penjelasan: "Hukum di Indonesia tidak peduli siapa yang pertama kali memikirkan atau menggunakan nama bisnis. Selama nama tersebut belum terdaftar resmi di negara, siapa saja berhak mendaftarkannya dan mengklaimnya sebagai milik mereka.",
+        case: "Kasus Geprek Bensu: Hilangnya hak atas nama brand karena didahului didaftarkan oleh pihak lain." 
+      },
+      { 
+        title: "2. Mengabaikan kebijakan Privasi Data", 
+        desc: "Mengumpulkan data lokasi, KTP, dan kartu kredit pelanggan/driver tanpa persetujuan (consent) dan enkripsi yang jelas.",
+        dasarHukum: "Pasal 16 Ayat (1) UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP): \"Pemrosesan Data Pribadi dilakukan berdasarkan... persetujuan yang sah secara eksplisit dari Subjek Data Pribadi.\"", 
+        penjelasan: "Mengambil data pengguna secara diam-diam adalah tindakan ilegal. Anda harus meminta izin secara jelas (misalnya lewat centang persetujuan wajib di aplikasi) dan menjelaskan untuk apa data itu digunakan.",
+        case: "Kasus Tokopedia (2020): Kebocoran jutaan data pengguna yang berujung teguran regulasi dan ancaman gugatan." 
+      },
+      { 
+        title: "3. Co-founder tanpa kesepakatan tertulis (Vesting)", 
+        desc: "Membagi saham 50:50 di awal tanpa skema vesting. Jika satu founder resign di bulan ke-2, ia membawa pergi 50% saham perusahaaan tanpa bekerja lagi.",
+        dasarHukum: "Pasal 1338 KUHPerdata: \"Semua perjanjian yang dibuat secara sah berlaku sebagai undang-undang bagi mereka yang membuatnya\" (Pacta Sunt Servanda). Tanpa kontrak vesting tertulis, porsi saham di Akta Notaris tidak bisa ditarik kembali secara sepihak.", 
+        penjelasan: "Vesting adalah masa percobaan komitmen bagi founder. Tanpa aturan ini, saham yang sudah tertulis di Akta Notaris adalah milik mutlak, dan tidak bisa ditarik kembali meskipun founder tersebut kabur atau menolak bekerja lagi.",
+        case: "Sengketa kepemilikan saham di awal pendirian WeWork, atau kasus keluarnya Eduardo Saverin dari Facebook." 
+      },
+      { 
+        title: "4. Salah klasifikasi: Karyawan vs Mitra (Driver)", 
+        desc: "Memperlakukan mitra driver seperti karyawan (memberi target pesanan mutlak, jam kerja kaku, sanksi pemecatan sepihak) namun menolak memberikan hak ketenagakerjaan (pesangon, BPJS).",
+        dasarHukum: "Pasal 1 Angka 15 UU No. 13 Tahun 2003 tentang Ketenagakerjaan: Hubungan kerja wajib memenuhi unsur Pekerjaan, Upah, dan Perintah. Jika unsur \"Perintah\" terbukti mendominasi, pengadilan berhak mengubah status mitra menjadi karyawan.", 
+        penjelasan: "Jangan memanggil mereka \"Mitra\" jika Anda mengatur jam kerjanya, menghukum jika menolak order, dan mendikte cara mereka bekerja. Jika itu dilakukan, hukum akan melihat mereka sebagai \"Karyawan\" yang berhak atas pesangon dan UMR.",
+        case: "Kasus klasifikasi driver Uber di UK / Berbagai gugatan mantan driver Ojol di Pengadilan Hubungan Industrial (PHI) Indonesia." 
+      },
+      { 
+        title: "5. Beroperasi tanpa Izin PSE Kominfo", 
+        desc: "Membuat aplikasi digital (platform B2C) namun tidak mendaftarkan sistemnya ke pemerintah sebelum diluncurkan.",
+        dasarHukum: "Pasal 2 Ayat (1) Permenkominfo No. 5 Tahun 2020 jo. Peraturan Pemerintah (PP) No. 71 Tahun 2019: \"Setiap Penyelenggara Sistem Elektronik (PSE) Lingkup Privat wajib melakukan pendaftaran... sebelum Sistem Elektronik mulai digunakan oleh Pengguna Sistem Elektronik.\"", 
+        penjelasan: "Aplikasi digital yang bisa diakses publik (seperti Rantang) wajib melapor dan mendaftar ke Kementerian Kominfo. Tanpa tanda daftar ini, aplikasi Anda dianggap ilegal dan bisa diblokir sewaktu-waktu.",
+        case: "Pemblokiran PayPal, Steam, Yahoo, dan Epic Games oleh Kominfo pada pertengahan tahun 2022." 
+      },
+      { 
+        title: "6. Mencampur dana pribadi dan perusahaan", 
+        desc: "Founder menggunakan rekening PT untuk cicilan mobil pribadi, atau menampung investasi di rekening pribadi.",
+        dasarHukum: "Pasal 3 Ayat (2) huruf 'b' UU No. 40 Tahun 2007 (UU PT): Pemegang saham menjadi bertanggung jawab penuh hingga harta pribadi (Piercing the Corporate Veil) apabila ia \"tidak memisahkan harta kekayaan pribadi dengan harta kekayaan Perseroan\".", 
+        penjelasan: "Perlindungan \"Tanggung Jawab Terbatas\" pada PT akan hancur otomatis jika pengadilan menemukan Anda menggunakan rekening PT untuk keperluan pribadi. Jika PT bangkrut, harta pribadi Anda bisa ikut disita untuk membayar utang perusahaan.",
+        case: "Sengketa kepailitan di mana kreditor berhasil menyita rumah pribadi founder karena terbukti mencampuradukkan keuangan usaha." 
+      },
+      { 
+        title: "7. Terms & Conditions hasil Copy-Paste", 
+        desc: "Menyalin dokumen T&C dari startup luar negeri yang biasanya memuat 'klausul cuci tangan' (exoneration clause). Misalnya, membuat aturan sepihak yang berbunyi: 'Perusahaan lepas tangan dan tidak bisa dituntut atas kerugian apapun yang dialami pengguna aplikasi'.",
+        dasarHukum: "Pasal 18 Ayat (1) huruf 'a' UU No. 8 Tahun 1999 tentang Perlindungan Konsumen: \"Pelaku usaha dilarang membuat atau mencantumkan klausula baku yang... menyatakan pengalihan tanggung jawab pelaku usaha.\"", 
+        penjelasan: "Hukum di Indonesia melarang keras perusahaan memuat kontrak sepihak untuk lari dari tanggung jawab mutlak. Memakai dokumen copy-paste yang berisi kalimat \"cuci tangan\" tersebut hanya akan dianggap batal (tidak sah) di pengadilan.",
+        case: "Sengketa platform aggregator Zomato/Swiggy di India terkait liabilitas pengiriman makanan basi kepada pelanggan." 
+      },
+      { 
+        title: "8. Menggunakan aset (foto/kode) tanpa lisensi", 
+        desc: "Menyalin foto makanan HD dari Google Images atau source code milik orang lain untuk diaplikasikan langsung pada platform komersial Rantang.",
+        dasarHukum: "Pasal 9 Ayat (3) UU No. 28 Tahun 2014 tentang Hak Cipta: \"Setiap Orang yang tanpa izin Pencipta atau Pemegang Hak Cipta dilarang melakukan Penggandaan dan/atau Penggunaan Secara Komersial Ciptaan.\"", 
+        penjelasan: "Mengambil gambar, desain antarmuka, atau baris kode dari internet tanpa membeli lisensi komersialnya adalah pencurian hak cipta. Pemilik asli bisa menuntut ganti rugi yang nilainya bisa mematikan startup Anda seketika.",
+        case: "Gugatan masif dari agensi stok foto seperti Getty Images terhadap berbagai startup atas pelanggaran hak cipta." 
+      },
+      { 
+        title: "9. NDA dan Non-Compete yang tidak masuk akal", 
+        desc: "Memaksa mantan karyawan menandatangani Non-Compete Clause (NCC) yang melarangnya bekerja di industri teknologi mana pun selama 10 tahun.",
+        dasarHukum: "Pasal 1320 jo. Pasal 1337 KUHPerdata tentang Syarat Sah Perjanjian: Suatu sebab/klausul adalah terlarang dan batal demi hukum apabila dilarang oleh undang-undang, atau berlawanan dengan ketertiban umum (menghilangkan hak seseorang mencari nafkah secara mutlak).", 
+        penjelasan: "Anda tidak bisa memutus rezeki orang lain. Kontrak yang melarang mantan karyawan bekerja selamanya di industri yang sama dianggap melanggar hak asasi dan ketertiban umum, sehingga kontrak tersebut otomatis gugur.",
+        case: "Gugatan karyawan restoran Jimmy John's di AS karena klausul Non-Compete yang dinilai berlebihan dan dibatalkan pengadilan." 
+      },
+      { 
+        title: "10. Lalai memotong dan menyetor Pajak", 
+        desc: "Perusahaan telah memotong PPh 21 dari gaji karyawan dan memungut PPN dari komisi merchant, namun uangnya dipakai untuk operasional startup (tidak disetor ke Kas Negara).",
+        dasarHukum: "Pasal 39 Ayat (1) huruf 'i' UU Ketentuan Umum dan Tata Cara Perpajakan (KUP): Setiap orang yang dengan sengaja tidak menyetorkan pajak yang telah dipotong/dipungut, diancam pidana penjara paling singkat 6 bulan dan denda minimal 2 kali jumlah pajak terutang.", 
+        penjelasan: "Uang pajak yang dipotong dari gaji karyawan (PPh) atau pelanggan (PPN) bukanlah kas perusahaan, melainkan uang titipan negara. Menggunakan uang ini untuk \"napas operasional\" startup adalah tindak pidana korupsi/penggelapan pajak.",
+        case: "Penindakan hukum terhadap beberapa founder startup awal yang menggunakan uang potongan pajak pekerja untuk 'runway' perusahaan." 
+      }
+    ];
+
+    const redFlagsContainer = document.getElementById('redflags-container');
+    redFlagsData.forEach((item, index) => {
+      redFlagsContainer.innerHTML += `
+        <div class="border border-gray-200 rounded-xl mb-4 overflow-hidden bg-white shadow-sm hover:shadow-md transition-shadow">
+          <button onclick="toggleAccordion('rf-${index}')" class="w-full px-6 py-4 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-semibold text-gray-800 text-lg">${item.title}</span>
+            <i data-lucide="chevron-down" id="icon-rf-${index}" class="w-5 h-5 text-gray-400 transition-transform"></i>
+          </button>
+          <div id="rf-${index}" class="hidden px-6 pb-5 text-gray-600 border-t border-gray-100 pt-4 text-left">
+            <div class="mb-3">${item.desc}</div>
+            <div class="mb-3"><strong>Dasar Hukum:</strong><br/>${item.dasarHukum}</div>
+            <div class="bg-orange-50 p-4 rounded-xl border border-orange-100 text-gray-800 text-sm">
+              <strong>Penjelasan Praktis:</strong><br/>${item.penjelasan}
+            </div>
+            <div class="mt-4 p-3 bg-red-50 border border-red-100 rounded-lg text-sm text-red-900 flex items-start gap-2 text-left">
+              <i data-lucide="alert-octagon" class="w-4 h-4 shrink-0 mt-0.5"></i>
+              <span><strong>Studi Kasus:</strong> ${item.case}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+    // --- DATA CONTRACTS ---
+    const contractsData = [
+      { 
+        id: "nda", name: "Non-Disclosure Agreement (NDA)", func: "Melindungi ide, kode sumber, dan data merchant saat berdiskusi dengan vendor eksternal atau calon karyawan.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Perjanjian Kerahasiaan (NDA)</h4>
+                  <p>Pada hari ini, disepakati perjanjian kerahasiaan antara PT Rantang Teknologi ("Pihak Pertama") dan [Nama Pihak Kedua] ("Pihak Kedua").</p>
+                  <p><strong>Pasal 1: Definisi Informasi Rahasia.</strong> Segala bentuk data, termasuk namun tidak terbatas pada algoritma rute pengiriman (routing algorithm), daftar mitra UMKM, data transaksi pelanggan, dan rencana bisnis Rantang.</p>
+                  <p><strong>Pasal 2: Kewajiban.</strong> Pihak Kedua dilarang membocorkan, membagikan, atau menggunakan Informasi Rahasia untuk kepentingan pribadi maupun pihak ketiga tanpa persetujuan tertulis dari Pihak Pertama (Merujuk pada UU Rahasia Dagang).</p>
+                  <p><strong>Pasal 3: Sanksi.</strong> Pelanggaran terhadap perjanjian ini akan mengakibatkan Pihak Kedua wajib membayar ganti rugi sebesar Rp 1.000.000.000,- (Satu Miliar Rupiah) dan tunduk pada tuntutan hukum perdata maupun pidana.</p>`
+      },
+      { 
+        id: "founder", name: "Founder Agreement", func: "Mengatur porsi saham, pembagian tugas, skema vesting, dan resolusi jika salah satu founder resign.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Perjanjian Pendiri (Founder Agreement)</h4>
+                  <p><strong>Pasal 1: Peran & Tanggung Jawab.</strong> Founder A (CEO) bertanggung jawab atas operasional dan fundraising. Founder B (CTO) bertanggung jawab atas pengembangan aplikasi Rantang.</p>
+                  <p><strong>Pasal 2: Kepemilikan Saham & Vesting.</strong> Saham dibagi 60% (CEO) dan 40% (CTO). Saham tunduk pada skema <em>Vesting</em> 4 tahun dengan <em>1-year cliff</em>. Artinya, jika salah satu founder keluar sebelum 1 tahun, ia tidak mendapatkan saham apa pun.</p>
+                  <p><strong>Pasal 3: Kekayaan Intelektual (IP).</strong> Segala kode, desain, dan merek dagang "Rantang" yang diciptakan oleh para pendiri sebelum dan sesudah PT didirikan, sepenuhnya menjadi milik PT Rantang Teknologi.</p>
+                  <p><strong>Pasal 4: Sengketa.</strong> Jika terjadi <em>deadlock</em> (kebuntuan keputusan), akan diselesaikan melalui musyawarah. Jika gagal, akan menggunakan jasa pihak ketiga (Mediator) atau tunduk pada klausul <em>Buy-out</em>.</p>`
+      },
+      { 
+        id: "employment", name: "Employment Agreement", func: "Perjanjian kerja (PKWT/PKWTT) yang mengatur gaji, hak, kewajiban, dan klausa kerahasiaan untuk karyawan Rantang.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Perjanjian Kerja Waktu Tertentu (PKWT)</h4>
+                  <p>Berdasarkan UU Ketenagakerjaan dan UU Cipta Kerja, disepakati:</p>
+                  <p><strong>Pasal 1: Posisi & Masa Kerja.</strong> Pihak Kedua dipekerjakan sebagai <em>Software Engineer</em> di PT Rantang Teknologi untuk masa kontrak selama 1 (satu) tahun.</p>
+                  <p><strong>Pasal 2: Hak & Kewajiban.</strong> Pihak Kedua berhak atas gaji sebesar Rp [X] per bulan, BPJS Kesehatan, dan BPJS Ketenagakerjaan. Pihak Kedua wajib mematuhi jam kerja dan peraturan perusahaan.</p>
+                  <p><strong>Pasal 3: Non-Compete Clause (Klausul Non-Kompetisi).</strong> Selama masa kerja dan 6 (enam) bulan setelah masa kerja berakhir, Pihak Kedua dilarang bekerja pada perusahaan kompetitor langsung di bidang <em>Food Delivery Aggregator</em> di Indonesia.</p>`
+      },
+      { 
+        id: "merchant", name: "Vendor / Merchant Agreement", func: "Kontrak dengan pemilik restoran/UMKM, mengatur persentase komisi, standar kualitas makanan, dan kewajiban pajak.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Perjanjian Kemitraan Merchant</h4>
+                  <p><strong>Pasal 1: Skema Komisi (Revenue Sharing).</strong> Rantang berhak memotong komisi sebesar 20% (di luar PPN) dari setiap transaksi sukses yang terjadi melalui platform Rantang.</p>
+                  <p><strong>Pasal 2: Kualitas & Keamanan Pangan.</strong> Merchant (Mitra UMKM) menjamin bahwa makanan yang dijual halal (jika dilabeli demikian), higienis, dan aman dikonsumsi. Merchant membebaskan Rantang dari segala tuntutan hukum yang diakibatkan oleh keracunan makanan.</p>
+                  <p><strong>Pasal 3: Hak Kekayaan Intelektual.</strong> Merchant memberikan lisensi non-eksklusif kepada Rantang untuk menggunakan logo, nama restoran, dan foto menu untuk keperluan promosi di dalam aplikasi.</p>`
+      },
+      { 
+        id: "tos", name: "Terms of Service (ToS)", func: "Aturan main penggunaan aplikasi bagi user, membatasi tanggung jawab (liability) Rantang jika makanan terlambat karena cuaca.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Syarat & Ketentuan Penggunaan (ToS)</h4>
+                  <p>Selamat datang di Rantang. Dengan menggunakan aplikasi ini, Anda setuju pada syarat berikut:</p>
+                  <p><strong>1. Peran Rantang:</strong> Rantang adalah perusahaan teknologi, bukan perusahaan transportasi atau penyedia makanan. Kami hanya bertindak sebagai perantara (aggregator) antara Anda, Merchant, dan Mitra Pengemudi independen.</p>
+                  <p><strong>2. Pembatasan Tanggung Jawab (Limitation of Liability):</strong> Rantang tidak bertanggung jawab atas keterlambatan pengiriman yang disebabkan oleh cuaca buruk, <em>force majeure</em>, atau kesalahan pada pihak Merchant. (Merujuk pada klausul baku UU Perlindungan Konsumen yang disesuaikan).</p>
+                  <p><strong>3. Kebijakan Pembatalan:</strong> Pesanan tidak dapat dibatalkan apabila status di aplikasi telah berubah menjadi "Makanan Sedang Disiapkan oleh Merchant".</p>`
+      },
+      { 
+        id: "privacy", name: "Privacy Policy", func: "Pernyataan publik bagaimana Rantang mengumpulkan, memproses, dan menghapus data lokasi & pembayaran user.", 
+        content: `<h4 class="font-bold text-center text-lg uppercase mb-4">Kebijakan Privasi (Privacy Policy)</h4>
+                  <p>Sebagai bentuk kepatuhan terhadap Undang-Undang Perlindungan Data Pribadi (UU PDP):</p>
+                  <p><strong>1. Pengumpulan Data:</strong> Kami mengumpulkan data Anda (Nama, Email, Nomor HP, Lokasi GPS akurat) semata-mata untuk memfasilitasi pengiriman makanan dari Merchant ke lokasi Anda.</p>
+                  <p><strong>2. Berbagi Data:</strong> Data spesifik seperti Nomor HP dan Lokasi hanya akan dibagikan kepada Mitra Pengemudi yang mengambil pesanan Anda, dan akan disamarkan (masked) setelah pesanan selesai.</p>
+                  <p><strong>3. Hak Subjek Data:</strong> Anda berhak meminta Rantang untuk menghapus seluruh data pribadi Anda dari server kami dengan mengajukan permohonan melalui email <em>dpo@rantang.com</em> (Hak untuk Dilupakan / <em>Right to be Forgotten</em>).</p>`
+      }
+    ];
+
+    const contractsContainer = document.getElementById('contracts-container');
+    contractsData.forEach(item => {
+      contractsContainer.innerHTML += `
+        <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-200 flex flex-col">
+          <h4 class="font-bold text-xl text-gray-900 mb-2 flex items-center gap-2">
+            <i data-lucide="file-text" class="w-5 h-5 text-orange-500"></i> ${item.name}
+          </h4>
+          <p class="text-gray-600 mb-6 flex-grow">${item.func}</p>
+          <button onclick="openModal('${item.id}')" class="inline-flex items-center justify-center gap-2 w-full py-2.5 bg-gray-50 text-orange-600 font-bold rounded-full border border-gray-200 hover:bg-orange-100 hover:border-orange-300 transition-all focus:outline-none">
+            Lihat Contoh Template
+          </button>
+        </div>
+      `;
+    });
+
+    // Re-initialize icons dynamically generated
+    lucide.createIcons();
+
+    // --- LOGIC FUNCTIONS ---
+
+    // Toggle Regulations 'Lihat Referensi'
+    function toggleReg(id) {
+      const element = document.getElementById(id);
+      const icon = document.getElementById('icon-' + id);
+      if (element.classList.contains('hidden')) {
+        element.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      } else {
+        element.classList.add('hidden');
+        icon.classList.remove('rotate-180');
+      }
+    }
+
+    // Toggle Accordion Red Flags
+    function toggleAccordion(id) {
+      const element = document.getElementById(id);
+      const icon = document.getElementById('icon-' + id);
+      if (element.classList.contains('hidden')) {
+        element.classList.remove('hidden');
+        icon.classList.add('rotate-180', 'text-orange-500');
+        icon.classList.remove('text-gray-400');
+      } else {
+        element.classList.add('hidden');
+        icon.classList.remove('rotate-180', 'text-orange-500');
+        icon.classList.add('text-gray-400');
+      }
+    }
+
+    // Switch Crisis Tabs
+    function switchCrisisTab(tabId) {
+      // Hide all contents
+      document.querySelectorAll('.crisis-content').forEach(el => el.classList.add('hidden'));
+      // Remove active classes from all buttons
+      document.querySelectorAll('.crisis-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-white', 'border-orange-500', 'text-orange-600');
+        btn.classList.add('border-transparent', 'text-gray-600', 'hover:bg-gray-100');
+      });
+      
+      // Show target content
+      document.getElementById(tabId).classList.remove('hidden');
+      // Set active classes on target button
+      const activeBtn = document.querySelector(`.crisis-tab-btn[data-target="${tabId}"]`);
+      if(activeBtn) {
+        activeBtn.classList.add('bg-white', 'border-orange-500', 'text-orange-600');
+        activeBtn.classList.remove('border-transparent', 'text-gray-600', 'hover:bg-gray-100');
+      }
+    }
+
+    // Modal Logic
+    const modal = document.getElementById('contract-modal');
+    function openModal(contractId) {
+      const contract = contractsData.find(c => c.id === contractId);
+      if(contract) {
+        document.getElementById('modal-title').innerText = contract.name;
+        document.getElementById('modal-content').innerHTML = contract.content;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden'; // prevent scrolling behind modal
+      }
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = 'auto'; // re-enable scrolling
+    }
+    
+    // Close modal when clicking outside content box
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) { closeModal(); }
+    });
+  </script>
+</body>
+</html>
